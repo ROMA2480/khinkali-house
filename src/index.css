@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #8B0000;
+  --color-secondary: #D2B48C;
+  --color-accent: #F5F5DC;
+  --color-dark: #2C1E1E;
+  
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-accent text-dark font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+.khinkali-pattern {
+  background-image: radial-gradient(#D2B48C 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 hover:shadow-lg active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-dark px-8 py-4 rounded-full font-bold transition-all hover:scale-105 hover:shadow-lg active:scale-95;
+}
+
+.steam {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, transparent 70%);
+  filter: blur(10px);
+  animation: steam-rise 3s infinite ease-out;
+  pointer-events: none;
+}
+
+@keyframes steam-rise {
+  0% { transform: translate(-50%, 0) scale(0.5); opacity: 0; }
+  50% { opacity: 0.5; }
+  100% { transform: translate(-50%, -100px) scale(1.5); opacity: 0; }
+}

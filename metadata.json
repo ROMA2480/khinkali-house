@@ -1,0 +1,7 @@
+{
+  "name": "Khinkali House",
+  "description": "Authentic Georgian restaurant specializing in traditional khinkali and khachapuri. Experience the warmth of Georgian hospitality.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
